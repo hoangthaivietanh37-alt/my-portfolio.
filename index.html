@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <title>CarServ - Dịch vụ rửa xe và chăm sóc xe</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="rửa xe, chăm sóc xe, vệ sinh nội thất, đánh bóng xe" name="keywords">
+    <meta content="CarServ - Dịch vụ rửa xe và chăm sóc xe chuyên nghiệp, đội ngũ giàu kinh nghiệm, thiết bị hiện đại." name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;700&family=Ubuntu:wght@400;500&display=swap" rel="stylesheet"> 
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Đang tải...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+    <!-- Topbar Start -->
+    <div class="container-fluid bg-light p-0">
+        <div class="row gx-0 d-none d-lg-flex">
+            <div class="col-lg-7 px-5 text-start">
+                <div class="h-100 d-inline-flex align-items-center py-3 me-4">
+                    <small class="fa fa-map-marker-alt text-primary me-2"></small>
+                    <small>17 Đường Mai Lão Bạng, TP. Vinh, Nghệ An</small>
+                </div>
+                <div class="h-100 d-inline-flex align-items-center py-3">
+                    <small class="far fa-clock text-primary me-2"></small>
+                    <small>Thứ 2 - Thứ 6 : 09:00 - 21:00</small>
+                </div>
+            </div>
+            <div class="col-lg-5 px-5 text-end">
+                <div class="h-100 d-inline-flex align-items-center py-3 me-4">
+                    <small class="fa fa-phone-alt text-primary me-2"></small>
+                    <small>0329737226</small>
+                </div>
+                <div class="h-100 d-inline-flex align-items-center">
+                    <a class="btn btn-sm-square bg-white text-primary me-1" href=""><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-sm-square bg-white text-primary me-1" href=""><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-sm-square bg-white text-primary me-1" href=""><i class="fab fa-linkedin-in"></i></a>
+                    <a class="btn btn-sm-square bg-white text-primary me-0" href=""><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Topbar End -->
+
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light shadow sticky-top p-0">
+        <a href="index.html" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
+            <h2 class="m-0 text-primary"><i class="fa fa-car me-3"></i>CarServ</h2>
+        </a>
+        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto p-4 p-lg-0">
+                <a href="index.html" class="nav-item nav-link active">Trang chủ</a>
+                <a href="about.html" class="nav-item nav-link">Giới thiệu</a>
+                <a href="service.html" class="nav-item nav-link">Dịch vụ</a>
+                <div class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Trang khác</a>
+                    <div class="dropdown-menu fade-up m-0">
+                        <a href="booking.html" class="dropdown-item">Đặt lịch</a>
+                        <a href="team.html" class="dropdown-item">Kỹ thuật viên</a>
+                        <a href="testimonial.html" class="dropdown-item">Đánh giá</a>
+                        <a href="404.html" class="dropdown-item">Trang 404</a>
+                    </div>
+                </div>
+                <a href="contact.html" class="nav-item nav-link">Liên hệ</a>
+            </div>
+            <a href="" class="btn btn-primary py-4 px-lg-5 d-none d-lg-block">Nhận báo giá<i class="fa fa-arrow-right ms-3"></i></a>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+
+
+    <!-- Carousel Start -->
+    <div class="container-fluid p-0 mb-5">
+        <div id="header-carousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img class="w-100" src="img/carousel-bg-1.jpg" alt="Image">
+                    <div class="carousel-caption d-flex align-items-center">
+                        <div class="container">
+                            <div class="row align-items-center justify-content-center justify-content-lg-start">
+                                <div class="col-10 col-lg-7 text-center text-lg-start">
+                                    <h6 class="text-white text-uppercase mb-3 animated slideInDown">// Dịch vụ rửa xe //</h6>
+                                    <h1 class="display-3 text-white mb-4 pb-3 animated slideInDown">Rửa xe sạch sáng như mới</h1>
+                                    <a href="" class="btn btn-primary py-3 px-5 animated slideInDown">Tìm hiểu thêm<i class="fa fa-arrow-right ms-3"></i></a>
+                                </div>
+                                <div class="col-lg-5 d-none d-lg-flex animated zoomIn">
+                                    <img class="img-fluid" src="img/carousel-1.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img class="w-100" src="img/carousel-bg-2.jpg" alt="Image">
+                    <div class="carousel-caption d-flex align-items-center">
+                        <div class="container">
+                            <div class="row align-items-center justify-content-center justify-content-lg-start">
+                                <div class="col-10 col-lg-7 text-center text-lg-start">
+                                    <h6 class="text-white text-uppercase mb-3 animated slideInDown">Dịch vụ rửa xe và chăm sóc xe chuyên nghiệp</h6>
+                                    <h1 class="display-3 text-white mb-4 pb-3 animated slideInDown">Trung tâm rửa xe uy tín</h1>
+                                    <a href="" class="btn btn-primary py-3 px-5 animated slideInDown">Tìm hiểu thêm<i class="fa fa-arrow-right ms-3"></i></a>
+                                </div>
+                                <div class="col-lg-5 d-none d-lg-flex animated zoomIn">
+                                    <img class="img-fluid" src="img/carousel-2.png" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#header-carousel"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Trước</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#header-carousel"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Sau</span>
+            </button>
+        </div>
+    </div>
+    <!-- Carousel End -->
+
+
+    <!-- Service Start -->
+    <div class="container-xxl py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="d-flex py-5 px-4">
+                        <i class="fa fa-certificate fa-3x text-primary flex-shrink-0"></i>
+                        <div class="ps-4">
+                            <h5 class="mb-3">Dịch vụ chất lượng</h5>
+                            <p>Chúng tôi chăm chút từng chiếc xe bằng quy trình rửa chuẩn và sản phẩm chất lượng cao</p>
+                            <a class="text-secondary border-bottom" href="">Xem thêm</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="d-flex bg-light py-5 px-4">
+                        <i class="fa fa-users-cog fa-3x text-primary flex-shrink-0"></i>
+                        <div class="ps-4">
+                            <h5 class="mb-3">Nhân viên chuyên môn</h5>
+                            <p>Đội ngũ nhân viên giàu kinh nghiệm, được đào tạo bài bản, luôn tận tâm chăm sóc xế yêu của bạn như xe của chính mình</p>
+                            <a class="text-secondary border-bottom" href="">Xem thêm</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="d-flex py-5 px-4">
+                        <i class="fa fa-tools fa-3x text-primary flex-shrink-0"></i>
+                        <div class="ps-4">
+                            <h5 class="mb-3">Thiết bị hiện đại</h5>
+                            <p>Trang bị máy móc và thiết bị hiện đại, đảm bảo xe được làm sạch hiệu quả, an toàn cho lớp sơn và nội thất</p>
+                            <a class="text-secondary border-bottom" href="">Xem thêm</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Service End -->
+
+
+    <!-- About Start -->
+    <div class="container-xxl py-5">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6 pt-4" style="min-height: 400px;">
+                    <div class="position-relative h-100 wow fadeIn" data-wow-delay="0.1s">
+                        <img class="position-absolute img-fluid w-100 h-100" src="img/about.jpg" style="object-fit: cover;" alt="">
+                        <div class="position-absolute top-0 end-0 mt-n4 me-n4 py-4 px-5" style="background: rgba(0, 0, 0, .08);">
+                            <h1 class="display-4 text-white mb-0">15 <span class="fs-4">Năm</span></h1>
+                            <h4 class="text-white">Kinh nghiệm</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <h6 class="text-primary text-uppercase">// Về chúng tôi //</h6>
+                    <h1 class="mb-4"><span class="text-primary">CarServ</span> là nơi tốt nhất để chăm sóc xe của bạn</h1>
+                    <p class="mb-4">Với hơn 15 năm kinh nghiệm trong lĩnh vực rửa xe và chăm sóc xe, CarServ mang đến dịch vụ sạch sâu, an toàn cho lớp sơn và nội thất. Đội ngũ nhân viên chuyên nghiệp cùng thiết bị hiện đại giúp chiếc xe của bạn luôn sáng bóng như mới.</p>
+                    <div class="row g-4 mb-3 pb-3">
+                        <div class="col-12 wow fadeIn" data-wow-delay="0.1s">
+                            <div class="d-flex">
+                                <div class="bg-light d-flex flex-shrink-0 align-items-center justify-content-center mt-1" style="width: 45px; height: 45px;">
+                                    <span class="fw-bold text-secondary">01</span>
+                                </div>
+                                <div class="ps-3">
+                                    <h6>Chuyên nghiệp và chuyên gia</h6>
+                                    <span>Đội ngũ nhân viên chuyên nghiệp, giàu kinh nghiệm</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 wow fadeIn" data-wow-delay="0.3s">
+                            <div class="d-flex">
+                                <div class="bg-light d-flex flex-shrink-0 align-items-center justify-content-center mt-1" style="width: 45px; height: 45px;">
+                                    <span class="fw-bold text-secondary">02</span>
+                                </div>
+                                <div class="ps-3">
+                                    <h6>Trung tâm dịch vụ chất lượng</h6>
+                                    <span>Chúng tôi cam kết mang đến dịch vụ chất lượng cao, đáp ứng mọi nhu cầu chăm sóc xe của bạn</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-12 wow fadeIn" data-wow-delay="0.5s">
+                            <div class="d-flex">
+                                <div class="bg-light d-flex flex-shrink-0 align-items-center justify-content-center mt-1" style="width: 45px; height: 45px;">
+                                    <span class="fw-bold text-secondary">03</span>
+                                </div>
+                                <div class="ps-3">
+                                    <h6>Đội ngũ đạt giải thưởng</h6>
+                                    <span>Được khách hàng tin tưởng và đánh giá cao</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="" class="btn btn-primary py-3 px-5">Xem thêm<i class="fa fa-arrow-right ms-3"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- About End -->
+
+
+    <!-- Fact Start -->
+    <div class="container-fluid fact bg-dark my-5 py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3 text-center wow fadeIn" data-wow-delay="0.1s">
+                    <i class="fa fa-check fa-2x text-white mb-3"></i>
+                    <h2 class="text-white mb-2" data-toggle="counter-up">15</h2>
+                    <p class="text-white mb-0">Năm kinh nghiệm</p>
+                </div>
+                <div class="col-md-6 col-lg-3 text-center wow fadeIn" data-wow-delay="0.3s">
+                    <i class="fa fa-users-cog fa-2x text-white mb-3"></i>
+                    <h2 class="text-white mb-2" data-toggle="counter-up">150</h2>
+                    <p class="text-white mb-0">Kỹ thuật viên chuyên gia</p>
+                </div>
+                <div class="col-md-6 col-lg-3 text-center wow fadeIn" data-wow-delay="0.5s">
+                    <i class="fa fa-users fa-2x text-white mb-3"></i>
+                    <h2 class="text-white mb-2" data-toggle="counter-up">2000</h2>
+                    <p class="text-white mb-0">Khách hàng hài lòng</p>
+                </div>
+                <div class="col-md-6 col-lg-3 text-center wow fadeIn" data-wow-delay="0.7s">
+                    <i class="fa fa-car fa-2x text-white mb-3"></i>
+                    <h2 class="text-white mb-2" data-toggle="counter-up">3500</h2>
+                    <p class="text-white mb-0">Xe đã phục vụ</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Fact End -->
+
+
+    <!-- Service Start -->
+    <div class="container-xxl service py-5">
+        <div class="container">
+            <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+                <h6 class="text-primary text-uppercase">// Dịch vụ của chúng tôi //</h6>
+                <h1 class="mb-5">Khám phá các dịch vụ của CarServ</h1>
+            </div>
+            <div class="row g-4 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="col-lg-4">
+                    <div class="nav w-100 nav-pills me-4">
+                        <button class="nav-link w-100 d-flex align-items-center text-start p-4 mb-4 active" data-bs-toggle="pill" data-bs-target="#tab-pane-1" type="button">
+                            <i class="fa fa-car-side fa-2x me-3"></i>
+                            <h4 class="m-0">Rửa xe ngoại thất</h4>
+                        </button>
+                        <button class="nav-link w-100 d-flex align-items-center text-start p-4 mb-4" data-bs-toggle="pill" data-bs-target="#tab-pane-2" type="button">
+                            <i class="fa fa-car fa-2x me-3"></i>
+                            <h4 class="m-0">Vệ sinh nội thất</h4>
+                        </button>
+                        <button class="nav-link w-100 d-flex align-items-center text-start p-4 mb-4" data-bs-toggle="pill" data-bs-target="#tab-pane-3" type="button">
+                            <i class="fa fa-cog fa-2x me-3"></i>
+                            <h4 class="m-0">Đánh bóng &amp; phủ sơn</h4>
+                        </button>
+                        <button class="nav-link w-100 d-flex align-items-center text-start p-4 mb-0" data-bs-toggle="pill" data-bs-target="#tab-pane-4" type="button">
+                            <i class="fa fa-oil-can fa-2x me-3"></i>
+                            <h4 class="m-0">Rửa khoang máy</h4>
+                        </button>
+                    </div>
+                </div>
+                <div class="col-lg-8">
+                    <div class="tab-content w-100">
+                        <div class="tab-pane fade show active" id="tab-pane-1">
+                            <div class="row g-4">
+                                <div class="col-md-6" style="min-height: 350px;">
+                                    <div class="position-relative h-100">
+                                        <img class="position-absolute img-fluid w-100 h-100" src="img/service-1.jpg"
+                                            style="object-fit: cover;" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <h3 class="mb-3">15 năm kinh nghiệm trong lĩnh vực rửa xe</h3>
+                                    <p class="mb-4">Xe được rửa sạch bụi bẩn, bùn đất và vết bám bằng thiết bị áp lực phù hợp cùng dung dịch chuyên dụng, giúp lớp sơn luôn sáng bóng và được bảo vệ an toàn.</p>
+                                    <p><i class="fa fa-check text-success me-3"></i>Dịch vụ chất lượng</p>
+                                    <p><i class="fa fa-check text-success me-3"></i>Nhân viên chuyên môn</p>
+                                    <p><i class="fa fa-check text-success me-3"></i>Thiết bị hiện đại</p>
+                                    <a href="" class="btn btn-primary py-3 px-5 mt-3">Xem thêm<i class="fa fa-arrow-right ms-3"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="tab-pane-2">
+                            <div class="row g-4">
+                                <div class="col-md-6" style="min-height: 350px;">
+                                    <div class="position-relative h-100">
+                                        <img class="position-absolute img-fluid w-100 h-100" src="img/service-2.jpg"
+                                            style="object-fit: cover;" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <h3 class="mb-3">Nội thất sạch sẽ, thơm tho như mới</h3>
+                                    <p class="mb-4">Từ ghế, thảm sàn đến taplo và trần xe đều được hút bụi và vệ sinh đúng chất liệu, loại bỏ vết bẩn, mùi khó chịu để không gian trong xe luôn thoải mái.</p>
+                                    <p><i class="fa fa-check text-success me-3"></i>Dịch vụ chất lượng</p>
+                                    <p><i class="fa fa-check text-success me-3"></i>Nhân viên chuyên môn</p>
+                                    <p><i class="fa fa-check text-success me-3"></i>Thiết bị hiện đại</p>
+                                    <a href="" class="btn btn-primary py-3 px-5 mt-3">Xem thêm<i class="fa fa-arrow-right ms-3"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="tab-pane-3">
+                            <div class="row g-4">
+                                <div class="col-md-6" style="min-height: 350px;">
+                                    <div class="position-relative h-100">
+                                        <img class="position-absolute img-fluid w-100 h-100" src="img/service-3.jpg"
+                                            style="object-fit: cover;" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <h3 class="mb-3">Đánh bóng và bảo vệ lớp sơn bền đẹp</h3>
+                                    <p class="mb-4">Xử lý vết xước nhẹ, làm mới bề mặt sơn và phủ lớp bảo vệ chuyên dụng, giúp xe sáng bóng lâu hơn và chống lại tác động của nắng, mưa và bụi bẩn.</p>
+                                    <p><i class="fa fa-check text-success me-3"></i>Dịch vụ chất lượng</p>
+                                    <p><i class="fa fa-check text-success me-3"></i>Nhân viên chuyên môn</p>
+                                    <p><i class="fa fa-check text-success me-3"></i>Thiết bị hiện đại</p>
+                                    <a href="" class="btn btn-primary py-3 px-5 mt-3">Xem thêm<i class="fa fa-arrow-right ms-3"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="tab-pane-4">
+                            <div class="row g-4">
+                                <div class="col-md-6" style="min-height: 350px;">
+                                    <div class="position-relative h-100">
+                                        <img class="position-absolute img-fluid w-100 h-100" src="img/service-4.jpg"
+                                            style="object-fit: cover;" alt="">
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <h3 class="mb-3">Làm sạch khoang máy an toàn</h3>
+                                    <p class="mb-4">Khoang máy được vệ sinh cẩn thận, loại bỏ bụi bẩn và dầu mỡ bám lâu ngày bằng quy trình an toàn cho các chi tiết điện, giúp động cơ gọn gàng và dễ kiểm tra hơn.</p>
+                                    <p><i class="fa fa-check text-success me-3"></i>Dịch vụ chất lượng</p>
+                                    <p><i class="fa fa-check text-success me-3"></i>Nhân viên chuyên môn</p>
+                                    <p><i class="fa fa-check text-success me-3"></i>Thiết bị hiện đại</p>
+                                    <a href="" class="btn btn-primary py-3 px-5 mt-3">Xem thêm<i class="fa fa-arrow-right ms-3"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Service End -->
+
+
+    <!-- Booking Start -->
+    <div class="container-fluid bg-secondary booking my-5 wow fadeInUp" data-wow-delay="0.1s">
+        <div class="container">
+            <div class="row gx-5">
+                <div class="col-lg-6 py-5">
+                    <div class="py-5">
+                        <h1 class="text-white mb-4">Đơn vị rửa xe và chăm sóc xe được chứng nhận, đạt nhiều giải thưởng</h1>
+                        <p class="text-white mb-0">CarServ tự hào là đơn vị cung cấp dịch vụ rửa xe và chăm sóc xe uy tín, được chứng nhận về chất lượng và nhiều lần nhận giải thưởng từ khách hàng cũng như các tổ chức trong ngành. Mọi quy trình đều được thực hiện theo tiêu chuẩn rõ ràng, sử dụng dung dịch chuyên dụng an toàn cho lớp sơn và nội thất, để mỗi chiếc xe đến với chúng tôi đều được chăm sóc tận tâm và cho kết quả sạch sáng như mới.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="bg-primary h-100 d-flex flex-column justify-content-center text-center p-5 wow zoomIn" data-wow-delay="0.6s">
+                        <h1 class="text-white mb-4">Đặt lịch dịch vụ</h1>
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-12 col-sm-6">
+                                    <input type="text" class="form-control border-0" placeholder="Họ và tên" style="height: 55px;">
+                                </div>
+                                <div class="col-12 col-sm-6">
+                                    <input type="email" class="form-control border-0" placeholder="Email của bạn" style="height: 55px;">
+                                </div>
+                                <div class="col-12 col-sm-6">
+                                    <select class="form-select border-0" style="height: 55px;">
+                                        <option selected>Chọn dịch vụ</option>
+                                        <option value="1">Rửa xe ngoại thất</option>
+                                        <option value="2">Vệ sinh nội thất</option>
+                                        <option value="3">Đánh bóng &amp; phủ sơn</option>
+                                    </select>
+                                </div>
+                                <div class="col-12 col-sm-6">
+                                    <div class="date" id="date1" data-target-input="nearest">
+                                        <input type="text"
+                                            class="form-control border-0 datetimepicker-input"
+                                            placeholder="Ngày sử dụng dịch vụ" data-target="#date1" data-toggle="datetimepicker" style="height: 55px;">
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <textarea class="form-control border-0" placeholder="Yêu cầu đặc biệt"></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button class="btn btn-secondary w-100 py-3" type="submit">Đặt lịch ngay</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Booking End -->
+
+
+    <!-- Team Start -->
+    <div class="container-xxl py-5">
+        <div class="container">
+            <div class="text-center wow fadeInUp" data-wow-delay="0.1s">
+                <h6 class="text-primary text-uppercase">// Kỹ thuật viên của chúng tôi //</h6>
+                <h1 class="mb-5">Đội ngũ kỹ thuật viên chuyên môn</h1>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="team-item">
+                        <div class="position-relative overflow-hidden">
+                            <img class="img-fluid" src="img/ba3.jpg" alt="">
+                            <div class="team-overlay position-absolute start-0 top-0 w-100 h-100">
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-twitter"></i></a>
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                        <div class="bg-light text-center p-4">
+                            <h5 class="fw-bold mb-0">Hoàng Thái Việt Anh</h5>
+                            <small>Mỗi chiếc xe đều là tài sản quý của khách hàng, nên tôi luôn làm sạch từng chi tiết nhỏ nhất như xe của chính mình.</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="team-item">
+                        <div class="position-relative overflow-hidden">
+                            <img class="img-fluid" src="img/ba4.jpg" alt="">
+                            <div class="team-overlay position-absolute start-0 top-0 w-100 h-100">
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-twitter"></i></a>
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                        <div class="bg-light text-center p-4">
+                            <h5 class="fw-bold mb-0">Hoàng Thái Minh Quân</h5>
+                            <small>Làm sạch nội thất không chỉ là hút bụi, mà còn phải xử lý đúng chất liệu để ghế và taplo luôn bền đẹp.</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="team-item">
+                        <div class="position-relative overflow-hidden">
+                            <img class="img-fluid" src="img/ba7.jpg" alt="">
+                            <div class="team-overlay position-absolute start-0 top-0 w-100 h-100">
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-twitter"></i></a>
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                        <div class="bg-light text-center p-4">
+                            <h5 class="fw-bold mb-0">Trần Quốc Hưng</h5>
+                            <small>Lớp sơn xe cần được chăm sóc đúng cách. Chọn dung dịch phù hợp và thao tác nhẹ tay sẽ giúp xe sáng bóng mà không để lại vết xước.</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
+                    <div class="team-item">
+                        <div class="position-relative overflow-hidden">
+                            <img class="img-fluid" src="img/ca1.jpg" alt="">
+                            <div class="team-overlay position-absolute start-0 top-0 w-100 h-100">
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-facebook-f"></i></a>
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-twitter"></i></a>
+                                <a class="btn btn-square mx-1" href=""><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                        <div class="bg-light text-center p-4">
+                            <h5 class="fw-bold mb-0">Lê Thanh Tùng</h5>
+                            <small>Niềm vui của tôi là khi khách nhận xe và nhìn thấy chiếc xe sạch sáng như mới. Làm đúng quy trình, bảo vệ lớp sơn xe bền đẹp.</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Team End -->
+
+
+    <!-- Testimonial Start -->
+    <div class="container-xxl py-5 wow fadeInUp" data-wow-delay="0.1s">
+        <div class="container">
+            <div class="text-center">
+                <h6 class="text-primary text-uppercase">// Đánh giá của khách hàng //</h6>
+                <h1 class="mb-5">Khách hàng nói về chúng tôi!</h1>
+            </div>
+            <div class="owl-carousel testimonial-carousel position-relative">
+                <div class="testimonial-item text-center">
+                    <img class="bg-light rounded-circle p-2 mx-auto mb-3" src="img/ba2.jpg" style="width: 80px; height: 80px;">
+                    <h5 class="mb-0">Phạm Văn A.Béo</h5>
+                    <p>Giám đốc</p>
+                    <div class="testimonial-text bg-light text-center p-4">
+                    <p class="mb-0">Xe của tôi được rửa sạch từ ngoài vào trong, nội thất thơm và không còn một vết bẩn nào. Nhân viên làm rất cẩn thận và nhiệt tình.</p>
+                    </div>
+                </div>
+                <div class="testimonial-item text-center">
+                    <img class="bg-light rounded-circle p-2 mx-auto mb-3" src="img/ba3.jpg" style="width: 80px; height: 80px;">
+                    <h5 class="mb-0">Trần Thị B.Gầy</h5>
+                    <p>Chủ siêu thị</p>
+                    <div class="testimonial-text bg-light text-center p-4">
+                    <p class="mb-0">Tôi đã đưa xe đến CarServ nhiều lần, lần nào cũng hài lòng. Xe sáng bóng như mới mà giá cả lại hợp lý.</p>
+                    </div>
+                </div>
+                <div class="testimonial-item text-center">
+                    <img class="bg-light rounded-circle p-2 mx-auto mb-3" src="img/ba8.jpg" style="width: 80px; height: 80px;">
+                    <h5 class="mb-0">Lê Văn C.Nhỏ</h5>
+                    <p>Giám đốc</p>
+                    <div class="testimonial-text bg-light text-center p-4">
+                    <p class="mb-0">Dịch vụ nhanh gọn, nhân viên tư vấn rõ ràng và không làm xước sơn xe. Gia đình tôi rất yên tâm khi giao xe cho CarServ.</p>
+                    </div>
+                </div>
+                <div class="testimonial-item text-center">
+                    <img class="bg-light rounded-circle p-2 mx-auto mb-3" src="img/ba1.jpg" style="width: 80px; height: 80px;">
+                    <h5 class="mb-0">Bành Thị A.Búa</h5>
+                    <p>Giáo viên mầm non</p>
+                    <div class="testimonial-text bg-light text-center p-4">
+                    <p class="mb-0">Thiết bị hiện đại, quy trình chuyên nghiệp. Xe chạy dịch vụ cả ngày bụi bẩn mà đến đây là sạch bong, rất đáng tin cậy.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Testimonial End -->
+
+
+    <!-- Footer Start -->
+    <div class="container-fluid bg-dark text-light footer pt-5 mt-5 wow fadeIn" data-wow-delay="0.1s">
+        <div class="container py-5">
+            <div class="row g-5">
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4">Địa chỉ</h4>
+                    <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>123 Đường Số 1, Hà Nội, Việt Nam</p>
+                    <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>0329737226</p>
+                    <p class="mb-2"><i class="fa fa-envelope me-3"></i>A.búa@gmail.com</p>
+                    <div class="d-flex pt-2">
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-twitter"></i></a>
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-facebook-f"></i></a>
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-youtube"></i></a>
+                        <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4">Giờ mở cửa</h4>
+                    <h6 class="text-light">Thứ Hai - Thứ Sáu:</h6>
+                    <p class="mb-4">09:00 - 21:00</p>
+                    <h6 class="text-light">Thứ Bảy - Chủ Nhật:</h6>
+                    <p class="mb-0">09:00 - 12:00</p>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4">Dịch vụ</h4>
+                    <a class="btn btn-link" href="">Rửa xe ngoại thất</a>
+                    <a class="btn btn-link" href="">Vệ sinh nội thất</a>
+                    <a class="btn btn-link" href="">Đánh bóng &amp; phủ sơn</a>
+                    <a class="btn btn-link" href="">Rửa khoang máy</a>
+                    <a class="btn btn-link" href="">Hút bụi nội thất</a>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4 class="text-light mb-4">Đăng ký nhận tin</h4>
+                    <p>Nhận tin tức và ưu đãi mới nhất từ CarServ qua email của bạn.</p>
+                    <div class="position-relative mx-auto" style="max-width: 400px;">
+                        <input class="form-control border-0 w-100 py-3 ps-4 pe-5" type="text" placeholder="Email của bạn">
+                        <button type="button" class="btn btn-primary py-2 position-absolute top-0 end-0 mt-2 me-2">Đăng ký</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">
+            <div class="copyright">
+                <div class="row">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        &copy; <a class="border-bottom" href="#">CarServ</a>, Bảo lưu mọi quyền.
+
+                        <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+                        Thiết kế bởi <a class="border-bottom" href="https://htmlcodex.com">HTML Codex</a>
+                        <br>Phân phối bởi: <a class="border-bottom" href="https://themewagon.com" target="_blank">ThemeWagon</a>
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <div class="footer-menu">
+                            <a href="">Trang chủ</a>
+                            <a href="">Cookie</a>
+                            <a href="">Trợ giúp</a>
+                            <a href="">Câu hỏi thường gặp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
